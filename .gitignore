@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+coverage.xml
+htmlcov/
+
+# Секреты и локальное окружение
+.env
+.env.*
+!.env.example
+*.pem
+
+# Node.js
+node_modules/
+
+# IDE / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Логи
+*.log
+setup_lab7.ps1

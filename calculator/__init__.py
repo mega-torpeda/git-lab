@@ -1,0 +1,5 @@
+"""Публичный API модуля калькулятора."""
+
+from calculator.core import add, divide, multiply, subtract
+
+__all__ = ["add", "subtract", "multiply", "divide"]

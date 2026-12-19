@@ -36,3 +36,4 @@ pytest -q
 ```text
 <type>(<scope>): <subject>
 ```
+
